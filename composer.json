@@ -1,0 +1,14 @@
+{
+  "name": "lawliet/parser",
+  "type": "project",
+  "require": {
+    "php": ">=8.2",
+    "ext-dom": "*",
+    "ext-libxml": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  }
+}
